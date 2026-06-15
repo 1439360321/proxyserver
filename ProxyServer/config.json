@@ -1,0 +1,11 @@
+{
+    "mode": "blacklist",
+    "blocked_domains": ["baidu.com","shu.edu.cn"],
+    "allowed_domains": ["baidu.com"],
+    "blocked_keywords": ["gambling"],
+    "auth": {
+        "enabled": true,
+        "username": "admin",
+        "password": "123456"
+    }
+}

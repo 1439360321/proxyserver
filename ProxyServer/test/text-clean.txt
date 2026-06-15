@@ -1,0 +1,3 @@
+This is a clean text file without any blocked keywords.
+It contains normal content that should pass through the proxy filter.
+Hello World! Welcome to proxy testing.

@@ -1,0 +1,2 @@
+This is a text file that contains the word gambling in it.
+The proxy should block this file because of keyword filtering.
